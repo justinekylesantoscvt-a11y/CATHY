@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cathy Dela Cruz | Virtual Administrative Assistant</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #c48cb3;
+            --dark: #2c2c2c;
+            --light: #fdf8fb;
+            --soft-pink: #f8e1ee;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light);
+            scroll-behavior: smooth;
+        }
+
+        /* Catchy Hover Glow for Buttons */
+        .btn-bio {
+            border: 2px solid var(--primary);
+            color: var(--primary);
+            transition: all 0.3s ease;
+        }
+
+        .btn-bio:hover {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 5px 15px rgba(196, 140, 179, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* Glassmorphism Skill Cards */
+        .skill-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            text-align: center;
+            transition: 0.4s;
+        }
+
+        .skill-card:hover {
+            transform: scale(1.05);
+            background: white;
+            box-shadow: 0 15px 35px rgba(196, 140, 179, 0.2);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(255,245,248,0.8), rgba(255,245,248,0.8)),
+            url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
+            background-size: cover;
+            padding: 160px 20px;
+            text-align: center;
+        }
+
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 3.5rem; }
+
+        /* Animation */
+        .fade-up { opacity: 0; transform: translateY(30px); transition: 0.8s ease-out; }
+        .fade-up.show { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" style="color:var(--primary); font-size: 1.7rem;" href="index.html">Cathy.D</a>
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link mx-2" href="index.html">Home</a>
+            <a class="nav-link mx-2" href="About.html">About</a>
+            <a class="nav-link mx-2" href="Skills.html">Skills</a>
+            <a class="nav-link btn px-4 ms-lg-3 text-white" style="background:var(--primary); border-radius:50px;" href="contact.html">Hire Me</a>
+        </div>
+    </div>
+</nav>
+
+<section id="home" class="hero">
+    <div class="container fade-up">
+        <h1 class="fw-bold">Hi, I'm <span style="color:var(--primary)">Cathy</span></h1>
+        <p class="lead">I'm a <span id="typing" class="fw-bold text-dark"></span>✨</p>
+        <a href="contact.html" class="btn btn-dark rounded-pill px-5 py-2 mt-3 shadow">Get Started</a>
+    </div>
+</section>
+
+<section id="about" class="py-5">
+    <div class="container text-center fade-up py-5">
+        <h6 class="text-uppercase fw-bold" style="color:var(--primary); letter-spacing: 2px;">Introduction</h6>
+        <h2 class="fw-bold mb-4">Professional Background</h2>
+        <p class="mx-auto" style="max-width: 750px; font-size: 1.1rem; color: #666;">
+            With <strong>4 years of high-level CSR experience in BGC</strong>, I bring corporate-grade precision to the virtual workspace. I help business owners stay organized so they can focus on what they love.
+        </p>
+        <div class="mt-4">
+            <a href="About.html" class="btn btn-bio rounded-pill px-5 py-2 fw-bold">Read Full Bio</a>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="py-5 bg-white">
+    <div class="container py-5">
+        <h2 class="text-center fw-bold mb-5">Areas of Expertise</h2>
+        <div class="row g-4 fade-up">
+            <div class="col-md-3">
+                <div class="skill-card">
+                    <i class="bi bi-envelope-heart fs-1" style="color:var(--primary)"></i>
+                    <h5 class="mt-3">Email Magic</h5>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-card">
+                    <i class="bi bi-calendar2-event fs-1" style="color:var(--primary)"></i>
+                    <h5 class="mt-3">Scheduling</h5>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-card">
+                    <i class="bi bi-chat-heart fs-1" style="color:var(--primary)"></i>
+                    <h5 class="mt-3">Client Care</h5>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="skill-card">
+                    <i class="bi bi-stars fs-1" style="color:var(--primary)"></i>
+                    <h5 class="mt-3">Admin Flair</h5>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5">
+            <a href="Skills.html" class="btn btn-outline-dark rounded-pill px-4">Explore My Qualifications</a>
+        </div>
+    </div>
+</section>
+
+<footer class="py-4 text-muted text-center border-top">
+    <small>© 2026 Cathy Dela Cruz | Virtual Administrative Specialist ♡</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Typing Effect
+    const words = ["Virtual Assistant","BGC Trained Specialist","Remote Support Expert"];
+    let i=0, j=0, currentWord="", isDeleting=false;
+    const typing = document.getElementById("typing");
+
+    function type(){
+        currentWord = words[i];
+        if(isDeleting){
+            typing.textContent=currentWord.substring(0,j--);
+            if(j<0){isDeleting=false;i=(i+1)%words.length;}
+        }else{
+            typing.textContent=currentWord.substring(0,j++);
+            if(j>currentWord.length){isDeleting=true;}
+        }
+        setTimeout(type, 100);
+    }
+    type();
+
+    // Scroll Fade Animation
+    const faders=document.querySelectorAll(".fade-up");
+    window.addEventListener("scroll",()=>{
+        faders.forEach(el=>{
+            const top=el.getBoundingClientRect().top;
+            if(top<window.innerHeight-100){ el.classList.add("show"); }
+        });
+    });
+</script>
+</body>
+</html>
